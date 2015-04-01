@@ -1,0 +1,1 @@
+This view helper displays [inline help] (http://getbootstrap.com/css/#forms-help-text) or error messages for a form element.
