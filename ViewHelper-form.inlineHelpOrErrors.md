@@ -1,1 +1,0 @@
-# form.inlineHelpOrErrors view helper
